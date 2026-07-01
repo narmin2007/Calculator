@@ -1,0 +1,64 @@
+        td {
+			border: none;
+			text-align: center;
+		}
+
+		input {
+			width: 200px;
+			height: 40px;
+			text-align: right;
+			padding: 0;
+			font-size: 18px;
+		}
+
+		table {
+			border: 1px solid black;
+			border-collapse: separate;
+			border-spacing: 2px;
+			text-align: center;
+			width: 300px;
+			height: 500px;
+			background-color: rgb(244, 55, 199);
+			box-shadow: 10px 10px 10px rgb(151, 36, 130);
+		}
+
+		button {
+			width: 65px;
+			height: 65px;
+			border-radius: 50%;
+			border: 1px solid black;
+			cursor: pointer;
+			font-size: 18px;
+			background-color: rgb(251, 175, 242);
+			color: rgb(0, 0, 0);
+			transition: 0.2s;
+
+		}
+
+		button:hover {
+			transform: scale(1.1);
+			box-shadow: 2px 2px 5px black;
+		}
+
+		button:active {
+			transform: scale(0.95);
+			background-color: rgb(255, 133, 214);
+		}
+
+		th {
+			text-align: center;
+		}
+
+		#screen {
+			width: 260px;
+			height: 45px;
+			border: 1px solid black;
+			margin: auto;
+			background-color: white;
+		}
+
+		.equal {
+			width: 130px;
+			border-radius: 100px;
+		}
+		
